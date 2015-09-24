@@ -1,3 +1,5 @@
+**Before reading this page, the [encode](https://github.com/AniDevTwitter/animeopenings/wiki/Encoding-videos) page might be a good read**
+
 All videos submitted to openings.moe should go through a QA (Quality Assurance/Acceptance) procedure. 
 
 The following are some general rules to keep in mind when checking video encodes.
