@@ -1,7 +1,7 @@
 **This page only applies to openings.moe, you may do whatever you wish for your own site**
 
 Recommended encoder: [ffmpeg](http://ffmpeg.org/)  
-I will not be covering how to use this encoder
+I will not be covering how to use this encoder, our staff's encode settings are stored in the repository
 
 Check out [this page](https://github.com/AniDevTwitter/animeopenings/wiki/Sourcing-videos) for information about how to find good video sources.
 
