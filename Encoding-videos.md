@@ -3,6 +3,8 @@
 Recommended encoder: [ffmpeg](http://ffmpeg.org/)  
 I will not be covering how to use this encoder
 
+Check out [this page](https://github.com/AniDevTwitter/animeopenings/wiki/Sourcing-videos) for information about how to find good video sources.
+
 ## Requirements
 
 * Your video must not be larger than 40 MB unless the opening is for some reason longer than 1.5 minutes, then ask Quad for details
