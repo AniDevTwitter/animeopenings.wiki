@@ -9,7 +9,7 @@
 ## Openings.moe method
 
 Openings.moe uses multiple reverse proxies along with GeoDNS to deliver videos from a server that's close to you. Also to increase performance and balance the server load.  
-Unfortunately this somewhat messes with a upload process a slight bit.
+Unfortunately this somewhat messes with the upload process a slight bit.
 
 **The regular method will work most of the time, however this is the recommended method**
 
