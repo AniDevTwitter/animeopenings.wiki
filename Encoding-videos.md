@@ -23,6 +23,6 @@ Your encode will be checked by staff, for details about the process, check the [
 ## Extras
 
 * 3 mbit/s is a max, not a target. For videos that could make do with 1,5 or 2 mbit/s, try to use that (i.e endings that are pretty much just a slideshow)
-* We accept openings both with and without credits. credits vs. creditless ended in a tie during a community vote.
+* We accept openings both with and without credits. A credits vs. creditless poll ended in a tie during a community vote.
 * Easter eggs are pretty much exempt from the above terms as long as quality is somewhat acceptable and the bitrate isn't above 3 mbit/s, we're not picky about that. As long as they're not complete crap
 * You may balance the bitrate between audio and video however you wish as long as both have passable quality
