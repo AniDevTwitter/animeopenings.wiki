@@ -9,12 +9,14 @@ I will not be covering how to use this encoder
 * The average bitrate of a video must not surpass 3,5 mbit/s, keep it below 3 mbit/s if possible.
 * The max bitrate of a video should not surpass 4 mbit/s
 * Preferrably use two-pass encoding
+* Videos must be 720p or the highest resolution available from a reliable source.
+* We do not accept 1080p encodes.
 * Videos must be in a WebM container and use the VP9 video codec
 * You must use the vorbis audio format, this may change when Opus support in browsers improves
 * Videos may not contain subtitle tracks (Firefox doesn't cooperate well with these).
 * Using the encoding settings provided in this repository does **not** guarantee that your encode will be accepted.
 
-Your encode will be checked by staff, for details, check the QA page (Coming soon)
+Your encode will be checked by staff, for details about the process, check the [QA page](https://github.com/AniDevTwitter/animeopenings/wiki/QA)
 
 ## Extras
 
