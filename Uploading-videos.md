@@ -13,7 +13,7 @@ Unfortunately this somewhat messes with a upload process a slight bit.
 
 **The regular method will work most of the time, however this is the recommended method**
 
-* Take the video that passed QA  
+* Take the video that passed [QA](https://github.com/AniDevTwitter/animeopenings/wiki/QA)  
 * Upload it to the "tocopy" folder
 * When the upload finishes leave the file there
 * Open names.php and fill in the needed information, then save it.
