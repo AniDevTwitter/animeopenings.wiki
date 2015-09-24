@@ -5,7 +5,7 @@ All videos submitted to openings.moe should go through a QA (Quality Assurance/A
 The following are some general rules to keep in mind when checking video encodes.
 
 * All encodes should be checked both by the one who created it and a person from the staff, not just the staff
-* Videos should preferably be downloaded to the computer and played back using a proper video player (eg. [KCP](http://haruhichan.com/forum/showthread.php?7545-KCP-Kawaii-Codec-Pack) or [mpv](http://mpv.io/))
+* Videos should preferably be downloaded and played back using a proper video player (eg. [KCP](http://haruhichan.com/forum/showthread.php?7545-KCP-Kawaii-Codec-Pack) or [mpv](http://mpv.io/))
 * Avoid VLC for QA, its internal codecs like to mess with color and stuff, which you cannot disable
 
 QA is hard work to define, since different issues always pop-up and it's hard to define them all, therefore QA is done mostly based on your own experience and knowledge.  
