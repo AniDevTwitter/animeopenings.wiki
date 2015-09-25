@@ -11,7 +11,7 @@
 Openings.moe uses multiple reverse proxies along with GeoDNS to deliver videos from a server that's close to you. Also to increase performance and balance the server load.  
 Unfortunately this somewhat messes with the upload process a slight bit.
 
-**The regular method will work most of the time, however this is the recommended method**
+**The regular method will work most of the time, however this is the recommended method when using a CDN like openings.moe does**
 
 * Take the video that passed [QA](https://github.com/AniDevTwitter/animeopenings/wiki/QA)  
 * Upload it to the "tocopy" folder
