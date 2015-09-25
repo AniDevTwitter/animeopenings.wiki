@@ -1,8 +1,8 @@
-**For openings.moe staff or people with a similar server setup, refer the the second option**
-
 ## Regular method:
 
-* Encode your video to a streamable format, I'd recommend either h.264 or VP9 video.
+**For openings.moe staff or people with a similar server setup, refer the the second option**
+
+* Encode your video to a streamable format, I'd recommend either h.264 or VP9 video. (If you're submitting the video to openings.moe, it must be a VP9 video file, check [the video encoding page for details](https://github.com/AniDevTwitter/animeopenings/wiki/Encoding-videos))
 * Upload your video to the "video" folder (Create it if it doesn't exist)
 * Fill in the information related to the video in names.php
 
