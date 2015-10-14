@@ -1,6 +1,6 @@
 [EXPERIMENTAL / WIP]
 
-To add subtitles to a video on the site, all that is required is a correctly timed .ass file and the font files (.ttf, .otf) used by it. We also like to know who originally created the subtitles so that we can attribute them correctly.
+To add subtitles to a video on the site, all that is required is a correctly timed .ass file and the font files (currently only accepted in .woff format) used by it. We also like to know who originally created the subtitles so that we can attribute them correctly.
 
 ## Ripping subtitles
 The easiest way to get these files is to rip them from a soft-subbed version of the video in .mkv format. This guide assumes you'll be using ffmpeg to do this.
