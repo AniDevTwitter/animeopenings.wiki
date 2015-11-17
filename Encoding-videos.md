@@ -1,28 +1,29 @@
 **This page only applies to openings.moe, you may do whatever you wish for your own site**
 
 Recommended encoder: [ffmpeg](http://ffmpeg.org/)  
-I will not be covering how to use this encoder, our staff's encode settings are stored in the repository
+I will not be covering how to use this encoder. Our staff's encode settings are stored in the repository.
 
 Check out [this page](https://github.com/AniDevTwitter/animeopenings/wiki/Sourcing-videos) for information about how to find good video sources.
 
 ## Requirements
 
-* Your video must not be larger than 40 MB unless the opening is for some reason longer than 1.5 minutes, then ask Quad for details
+* Your video must not be larger than 40 MB unless the video is for some reason longer than 1.5 minutes, then ask Quad for details
 * The average bitrate of a video must not surpass 3,5 mbit/s, keep it below 3 mbit/s if possible.
-* The max bitrate of a video should not surpass 4 mbit/s
-* Preferrably use two-pass encoding
+* The max bitrate of a video should not surpass 4 mbit/s.
+* Use two-pass encoding if possible.
 * Videos must be 720p or the highest resolution available from a reliable source.
 * We do not accept 1080p encodes.
-* Videos must be in a WebM container and use the VP9 video codec
-* You must use the vorbis audio format, this may change when Opus support in browsers improves
+* Videos must be in a WebM container and use the VP9 video codec.
+* You must use the vorbis audio format. This may change when Opus support in browsers improves.
 * Videos may not contain subtitle tracks (Firefox doesn't cooperate well with these).
 * Using the encoding settings provided in this repository does **not** guarantee that your encode will be accepted.
+* Files should be in the format "Opening1-GurrenLagaan".
 
 Your encode will be checked by staff, for details about the process, check the [QA page](https://github.com/AniDevTwitter/animeopenings/wiki/QA)
 
 ## Extras
 
-* 3 mbit/s is a max, not a target. For videos that could make do with 1,5 or 2 mbit/s, try to use that (i.e endings that are pretty much just a slideshow)
-* We accept openings both with and without credits. A credits vs. creditless poll ended in a tie during a community vote.
-* Easter eggs are pretty much exempt from the above terms as long as quality is somewhat acceptable and the bitrate isn't above 3 mbit/s, we're not picky about that. As long as they're not complete crap
-* You may balance the bitrate between audio and video however you wish as long as both have passable quality
+* 3 mbit/s is a max, not a target. For videos that could make do with 1,5 or 2 mbit/s, try to use that (i.e endings that are pretty much just a slideshow).
+* We accept openings both with and without credits. A credits vs creditless poll ended in a tie during a community vote.
+* Easter eggs are pretty much exempt from the above terms as long as quality is somewhat acceptable and the bitrate isn't above 3 mbit/s, we're not picky about that. As long as they're not complete crap.
+* You may balance the bitrate between audio and video however you wish as long as both have passable quality.
