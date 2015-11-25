@@ -17,7 +17,7 @@ Check out [this page](https://github.com/AniDevTwitter/animeopenings/wiki/Sourci
 * You must use the vorbis audio format. This may change when Opus support in browsers improves.
 * Videos may not contain subtitle tracks (Firefox doesn't cooperate well with these).
 * Using the encoding settings provided in this repository does **not** guarantee that your encode will be accepted.
-* Files should be in the format "Opening1-GurrenLagaan".
+* Filenames should be in the format "Title-AnimeSeries.webm", i.e "Opening1-GurrenLagann.webm"
 
 Your encode will be checked by staff, for details about the process, check the [QA page](https://github.com/AniDevTwitter/animeopenings/wiki/QA)
 
