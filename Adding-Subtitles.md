@@ -24,7 +24,7 @@ Fonts can also be changed in the [Events] section of the .ass file with the `\fn
 
 ## Adding files to be QA'ed
 
-Zip up the .ass file and the font files and upload them somewhere public, then contact us in our IRC channel, #aniop on the Rizon network (can be accessed [here](https://mio.openings.moe/hub/chat.php)).
+Zip up the .ass file and the font files and upload them somewhere public, then contact us in our IRC channel, #aniop on the Rizon network (which can be accessed [here](https://openings.moe/hub/chat.php)).
 
 ## Installing and activating subtitles (only staff need to worry about this)
 [TODO/IN PROGRESS]  
