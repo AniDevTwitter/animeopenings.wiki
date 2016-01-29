@@ -1,7 +1,7 @@
 *Fully Implemented*
 * [Script Info]
 ** Custom Setting 'TimeOffset'
-*** Delays all subtitles by the specified number of seconds.
+*** Advances all subtitles by the specified number of seconds.
 * Style Parameters
 ** Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, Outline, Shadow, Alignment, MarginL, MarginR, and MarginV
 ** Custom Parameter 'Blur'
