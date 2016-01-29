@@ -24,9 +24,9 @@
 *** I don't know what this does.
 * Event Overrides
 ** \fr, \frx, \fry, and \frz
-*** Multiple rotations of the same type in one line don't work. The last one overwrites the previous ones.
+*** Multiple rotations of the same type in one line don't work. The last one overwrites the previous ones. Rotations can only be applied to the entire line, not separate parts of a line.
 ** \K and \kf
-*** Using \t() to change the colors during the \kf effect does not work.
+*** Using \t() to change the colors during the \kf effect does not work. If a color is changed after \kf has been stated in a line, it will not be set.
 ** \p
 *** If there is text on the same line as a path, neither is likely to be positioned correctly. The number after \p is not used.
 ** \t()
