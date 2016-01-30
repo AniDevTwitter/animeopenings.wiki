@@ -31,6 +31,7 @@
 *** If there is text on the same line as a path, neither is likely to be positioned correctly. The number after \p is not used.
 ** \t()
 *** The accel parameter is not yet used because I haven't figured out how to convert it to a cubic bezier curve. It defaults to linear.
+*** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter, which is properly implemented in this case even though it hasn't been implemented in any other case.
 
 *Not Implemented*
 * [Script Info]
