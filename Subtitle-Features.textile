@@ -10,8 +10,7 @@
 * Event Parameters
 ** Layer, Start, End, Style, MarginL, MarginR, MarginV, and Text
 * Event Overrides
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i0, \i1, \u0, \u1, \s0, and \s1
-** \alpha, \1a, \2a, \3a, \4a, \a, \an, \c, \1c, \2c, \3c, \4c, \fad(), \fade(), \fn, \fs, \fsp, \k, \ko, \kt, \move(), \org(), \pbo, \pos(), and \r
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \c, \1c, \2c, \3c, \4c, \fad(), \fade(), \fn, \fs, \fsp, \k, \ko, \kt, \move(), \org(), \pbo, \pos(), and \r
 
 *Partially Implemented*
 * Style Parameters
