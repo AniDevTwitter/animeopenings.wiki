@@ -11,7 +11,7 @@ Check out [this page](https://github.com/AniDevTwitter/animeopenings/wiki/Sourci
 * The average bitrate of a video must not surpass 3,5 mbit/s, keep it below 3 mbit/s if possible.
 * The max bitrate of a video should not surpass 4 mbit/s.
 * Use two-pass encoding if possible.
-* Videos must be 720p or the highest resolution available from a reliable source.
+* Videos must be 720p at most. Videos larger than 720p should be scaled down to 720p.
 * We do not accept 1080p encodes.
 * Videos must be in a WebM container and use the VP9 video codec.
 * You must use the vorbis audio format. This may change when Opus support in browsers improves.
