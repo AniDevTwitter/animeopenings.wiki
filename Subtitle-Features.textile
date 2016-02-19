@@ -40,10 +40,10 @@
 ** Timer
 *** No one seems to have implemented this. I'm not sure how it's supposed to work, but I doubt it will be used.
 ** WrapStyle and \q
-*** Changes line wrapping style.
+*** Changes line wrapping style. \N always breaks.
 *** 0: smart wrapping, lines are evenly broken
-*** 1: end-of-line word wrapping, only \N breaks
-*** 2: no word wrapping, \n and \N both break
+*** 1: end-of-line word wrapping
+*** 2: no word wrapping, \n also breaks
 *** 3: same as 0, but lower line gets wider
 * Event Overrides
 ** \n and \N
