@@ -3,6 +3,8 @@
 Recommended encoder: [ffmpeg](http://ffmpeg.org/)  
 I will not be covering how to use this encoder. Our staff's encode settings are stored in the repository.
 
+**Hint:** You can use our [comfy encoding script](https://github.com/AniDevTwitter/animeopenings/tree/master/encode).
+
 Check out [this page](https://github.com/AniDevTwitter/animeopenings/wiki/Sourcing-videos) for information about how to find good video sources.
 
 ## Requirements
