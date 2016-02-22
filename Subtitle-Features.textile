@@ -10,24 +10,33 @@
 * Event Parameters
 ** Layer, Start, End, Style, MarginL, MarginR, MarginV, and Text
 * Event Overrides
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \c, \1c, \2c, \3c, \4c, \fad(), \fade(), \fn, \fs, \fsp, \k, \ko, \kt, \move(), \org(), \pbo, \pos(), and \r
+** \n and \N
+*** Soft and hard line breaks.
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \c, \1c, \2c, \3c, \4c, \fad(), \fade(), \fn, \fs, \fsp, \k, \ko, \kt, \move(), \org(), \pbo, \pos(), \q, and \r
 
 *Partially Implemented*
+* [Script Info]
+** WrapStyle (and \q)
+*** Changes line wrapping style. \N always breaks.
+*** 0: smart wrapping, lines are evenly broken (not supported)
+*** 1: end-of-line word wrapping (not supported)
+*** 2: no word wrapping, \n also breaks (default)
+*** 3: same as 0, but lower line gets wider (not supported)
 * Style Parameters
 ** BorderStyle
-*** BorderStyle 1 works. BorderStyle 3 works for all likely use cases, though it does not work when part of the text is made transparent (the border will still be there).
+*** BorderStyle 1 works.
+*** BorderStyle 3 works for all likely use cases, though it does not work when part of the text is made transparent (the border will still be there).
 ** Encoding
 *** Can properly orientate Shift-JIS in certain cases.
-* Event Parameters
-** Effect
-*** I don't know what this does.
 * Event Overrides
 ** \be, \blur, \bord, \fax, \fay, \fr, \frx, \fry, \frz, \fscx, \fscy, \shad, \xshad, and \yshad
 *** Multiple overrides of the same type in one line don't work. The last one overwrites the previous ones. These overrides can only be applied to the entire line, not separate parts of a line.
 ** \K and \kf
-*** Using \t() to change the colors during the \kf effect does not work. If a color is changed after \kf has been stated in an override block, it will not be set.
+*** Using \t() to change the colors during the \kf effect does not work.
+*** If a color is changed after \kf has been stated in an override block, it will not be set.
 ** \p
-*** If there is text on the same line as a path, neither is likely to be positioned correctly. The number after \p is not used.
+*** If there is text on the same line as a path, neither is likely to be positioned correctly.
+*** The number after \p is not used.
 ** \t()
 *** The accel parameter is not yet used because I haven't figured out how to convert it to a cubic bezier curve. It defaults to linear.
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter, which is properly implemented in this case even though it hasn't been implemented in any other case.
@@ -39,15 +48,10 @@
 *** Subtitle color depth. Has ANYONE implemented this?
 ** Timer
 *** No one seems to have implemented this. I'm not sure how it's supposed to work, but I doubt it will be used.
-** WrapStyle and \q
-*** Changes line wrapping style. \N always breaks.
-*** 0: smart wrapping, lines are evenly broken
-*** 1: end-of-line word wrapping
-*** 2: no word wrapping, \n also breaks
-*** 3: same as 0, but lower line gets wider
+* Event Parameters
+** Effect
+*** I don't know what this does.
 * Event Overrides
-** \n and \N
-*** Soft and hard line breaks.
 ** \fe
 *** Changes font encoding (Windows-1252, UTF-8, ...).
 ** \clip and \iclip
