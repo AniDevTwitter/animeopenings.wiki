@@ -18,6 +18,7 @@ Check out [this page](https://github.com/AniDevTwitter/animeopenings/wiki/Sourci
 * You must use the Vorbis audio format. This may change when Opus support in browsers improves.
 * Audio should be normalized to -0.4dB.
 * Videos may not contain subtitle tracks (Firefox doesn't cooperate well with these).
+* There should not be any black frames at the start or end of the video (unless it's a fade in/out, then it can have 1 black frame).
 * Using the encoding settings provided in [this repository](https://github.com/AniDevTwitter/animeopenings/blob/master/encode/settings) does **not** guarantee that your encode will be accepted.
 * Filenames should be in the format "Title-AnimeSeries.webm" (e.x. "Opening1-GurrenLagann.webm").
 
