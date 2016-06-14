@@ -65,6 +65,6 @@
 ** Could probably be implemented.
 
 *Other Issues*
-* \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the drop-shadow filter is "not yet supported":https://bugs.chromium.org/p/chromium/issues/detail?id=109224. (Jun. 14, 2016)
+* \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported":https://bugs.chromium.org/p/chromium/issues/detail?id=109224. (Jun. 14, 2016)
 * Spacing and \fsp do not work in Firefox because "letter-spacing is not yet supported":https://bugzilla.mozilla.org/show_bug.cgi?id=371787. (Jun. 14, 2016)
 * Using \t() on \fs may not work well. Use \t() with \fscx and \fscy instead if possible.
