@@ -12,7 +12,7 @@
 * Event Overrides
 ** \n and \N
 *** Soft and hard line breaks.
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \c, \1c, \2c, \3c, \4c, \fad(), \fade(), \fn, \fs, \fsp, \k, \ko, \kt, \move(), \org(), \pbo, \pos(), \q, and \r
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fn, \fs, \fsp, \k, \ko, \kt, \move(), \org(), \pbo, \pos(), \q, and \r
 ** \t()
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
 
@@ -38,7 +38,6 @@
 *** If a color is changed after \kf has been stated in an override block, it will not be set.
 ** \p
 *** If there is text on the same line as a path, neither is likely to be positioned correctly.
-*** The number after \p is not used.
 
 *Not Implemented*
 * [Script Info]
@@ -53,8 +52,6 @@
 * Event Overrides
 ** \fe
 *** Changes font encoding (Windows-1252, UTF-8, ...).
-** \clip and \iclip
-*** Use clip-path?
 ** \xbord, \ybord
 *** Not sure how to do these.
 * [Events] Picture, Sound, Movie, and Command
