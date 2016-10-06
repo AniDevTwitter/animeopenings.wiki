@@ -12,7 +12,7 @@
 * Event Overrides
 ** \n and \N
 *** Soft and hard line breaks.
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fn, \fs, \fsp, \k, \ko, \kt, \move(), \org(), \pbo, \pos(), \q, and \r
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fay, \fn, \frx, \fs, \fscy, \fsp, \k, \ko, \kt, \move(), \org(), \pbo, \pos(), \q, \r, \shad, \xshad, and \yshad
 ** \t()
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
 
@@ -31,11 +31,10 @@
 ** Encoding
 *** Can properly orientate Shift-JIS in certain cases.
 * Event Overrides
-** \be, \blur, \bord, \fax, \fay, \fr, \frx, \fry, \frz, \fscx, \fscy, \shad, \xshad, and \yshad
+** \fax, \fr, \fry, \frz, and \fscx
 *** Multiple overrides of the same type in one line don't work. The last one overwrites the previous ones. These overrides can only be applied to the entire line, not separate parts of a line.
 ** \K and \kf
 *** Using \t() to change the colors during the \kf effect does not work.
-*** If a color is changed after \kf has been stated in an override block, it will not be set.
 ** \p
 *** If there is text on the same line as a path, neither is likely to be positioned correctly.
 
