@@ -36,7 +36,8 @@
 ** \K and \kf
 *** Using \t() to change the colors during the \kf effect does not work.
 ** \p
-*** If there is text on the same line as a path, neither is likely to be positioned correctly.
+*** If there is more than one path defined on a line, only the first will be positioned correctly.
+*** If there is text on the same line as a path, the path will only be positioned correctly if it is the first thing in the line.
 
 *Not Implemented*
 * [Script Info]
@@ -61,5 +62,6 @@
 ** Could probably be implemented.
 
 *Other Issues*
-* \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported":https://bugs.chromium.org/p/chromium/issues/detail?id=109224. (Oct. 6, 2016)
-* Spacing and \fsp do not work in Firefox because "letter-spacing is not yet supported":https://bugzilla.mozilla.org/show_bug.cgi?id=371787. (Oct. 6, 2016)
+* \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported":https://bugs.chromium.org/p/chromium/issues/detail?id=109224. (Nov. 4, 2016)
+* Spacing and \fsp do not work in Firefox because "letter-spacing is not yet supported":https://bugzilla.mozilla.org/show_bug.cgi?id=371787. (Nov. 4, 2016)
+* Various things may not be positioned correctly in Chrome because they don't yet support using the "CSS transform-origin property on SVG objects":https://jsfiddle.net/ccyjdcky/.
