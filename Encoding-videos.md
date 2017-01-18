@@ -27,5 +27,5 @@ Your encode will be checked by staff, for details about the process, check the [
 ## Extras
 
 * 3 mbit/s is a max, not a target. For videos that could make do with 1.5 or 2 mbit/s, try to use that (i.e. endings that are pretty much just a slideshow).
-* Videos should not have hardcoded credits if possible. We can actually display .ass subtitles, so use them instead.
+* Videos should not have hardcoded subtitles if possible. We can actually display .ass subtitles, so use them instead.
 * Easter eggs are pretty much exempt from the above terms as long as quality is somewhat acceptable and the bitrate isn't above 3 mbit/s. We're not picky about that as long as they're not complete crap.
