@@ -1,4 +1,4 @@
-**This page only applies to openings.moe, you may do whatever you wish for your own site**
+**This page only applies to openings.moe, you may do whatever you wish if you host your own copy of the site**
 
 Recommended encoder: [ffmpeg](http://ffmpeg.org/)  
 I will not be covering how to use this encoder. Our staff's encode settings are stored [in the repository](https://github.com/AniDevTwitter/animeopenings/blob/master/encode/settings).
