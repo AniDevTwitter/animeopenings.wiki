@@ -12,7 +12,7 @@
 * Event Overrides
 ** \n and \N
 *** Soft and hard line breaks.
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fay, \fn, \frx, \fs, \fscy, \fsp, \k, \ko, \kt, \move(), \org(), \pbo, \pos(), \q, \r, \shad, \xshad, and \yshad
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \ko, \kt, \move(), \org(), \p, \pbo, \pos(), \q, \r, \shad, \xshad, and \yshad
 ** \t()
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
 
@@ -24,28 +24,23 @@
 *** 1: end-of-line word wrapping (not supported)
 *** 2: no word wrapping, \n also breaks (default)
 *** 3: same as 0, but lower line gets wider (not supported)
+** Timer
+*** The value is read in and I know how to use it, but it would be a performance hit so I'm not going to implement it until I see a file that actually uses it.
 * Style Parameters
 ** BorderStyle
 *** BorderStyle 1 works.
 *** BorderStyle 3 works for all likely use cases, though it does not work when part of the text is made transparent (the border will still be there).
-** Encoding
-*** Can properly orientate Shift-JIS in certain cases.
 * Event Overrides
-** \fax, \fr, \fry, \frz, and \fscx
-*** Multiple overrides of the same type in one line don't work. The last one overwrites the previous ones. These overrides can only be applied to the entire line, not separate parts of a line.
 ** \K and \kf
 *** Using \t() to change the colors during the \kf effect does not work.
-** \p
-*** If there is more than one path defined on a line, only the first will be positioned correctly.
-*** If there is text on the same line as a path, the path will only be positioned correctly if it is the first thing in the line.
 
 *Not Implemented*
 * [Script Info]
 ** Collisions
 ** PlayDepth
-*** Subtitle color depth. Has ANYONE implemented this?
-** Timer
-*** No one seems to have implemented this so I'm not sure how it's supposed to work, but I doubt it will be used.
+*** Subtitle color depth.
+* Style Parameters
+** Encoding
 * Event Parameters
 ** Effect
 *** I don't know what this does.
