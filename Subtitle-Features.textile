@@ -31,9 +31,9 @@
 *** BorderStyle 1 works.
 *** BorderStyle 3 works for all likely use cases, though it does not work when part of the text is made transparent (the border will still be there).
 *** You can use the function `setBorderStyle` on the subtitle object to override the styles in the subtitle document.
-**** `setBorderStyle(0)` will tell the renderer to use the styles as defined in the subtitle document.
-**** `setBorderStyle(1)` will make all subtitle lines use BorderStyle 1.
-**** `setBorderStyle(3)` will make all subtitle lines use BorderStyle 3.
+**** @setBorderStyle(0)@ will tell the renderer to use the styles as defined in the subtitle document.
+**** @setBorderStyle(1)@ will make all subtitle lines use BorderStyle 1.
+**** @setBorderStyle(3)@ will make all subtitle lines use BorderStyle 3.
 * Event Overrides
 ** \K and \kf
 *** Using \t() to change the colors during the \kf effect does not work.
