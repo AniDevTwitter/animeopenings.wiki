@@ -1,5 +1,6 @@
 *Fully Implemented*
 * [Script Info]
+** PlayResX and PlayResY
 ** Custom Setting 'TimeOffset'
 *** All subtitles will be displayed this many seconds earlier than stated by their line.
 * Style Parameters
