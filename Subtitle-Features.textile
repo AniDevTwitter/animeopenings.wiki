@@ -61,7 +61,7 @@
 * [Graphics]
 ** Could probably be implemented.
 
-*Other Issues (Last Checked Feb. 4, 2017)*
+*Other Issues (Last Checked March 5, 2017)*
 * \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported":https://bugs.chromium.org/p/chromium/issues/detail?id=109224.
 * Spacing and \fsp do not work in Firefox because "letter-spacing is not yet supported":https://bugzilla.mozilla.org/show_bug.cgi?id=371787.
 * Various things may not be positioned correctly in Chrome because they don't yet support using the "CSS transform-origin property on SVG elements":https://jsfiddle.net/ccyjdcky/ ("this is a SVG2 issue, not a CSS issue":http://stackoverflow.com/a/35640653/3878168).
