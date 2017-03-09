@@ -4,7 +4,11 @@
 ** Custom Setting 'TimeOffset'
 *** All subtitles will be displayed this many seconds earlier than stated by their line.
 * Style Parameters
-** Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, Outline, Shadow, Alignment, MarginL, MarginR, and MarginV
+** Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, and MarginV
+** You can use the function `setBorderStyle` on the subtitle object to override the styles in the subtitle document.
+*** @setBorderStyle(0)@ will tell the renderer to use the styles as defined in the subtitle document.
+*** @setBorderStyle(1)@ will make all subtitle lines use border style 1.
+*** @setBorderStyle(3)@ will make all subtitle lines use border style 3.
 ** Custom Parameter 'Blur'
 *** Has same effect as the event overrides \be and \blur.
 ** Parameter order does not matter. Unset parameters can be omitted.
@@ -13,7 +17,7 @@
 * Event Overrides
 ** \n and \N
 *** Soft and hard line breaks.
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \ko, \kt, \move(), \org(), \p, \pbo, \pos(), \q, \r, \shad, \xshad, and \yshad
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \p, \pbo, \pos(), \q, \r, \shad, \xshad, and \yshad
 ** \t()
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
 
@@ -27,17 +31,6 @@
 *** 3: same as 0, but lower line gets wider (not supported)
 ** Timer
 *** The value is read in, but I've found two conflicting descriptions of what it actually does, and VLC seems to ignore it so I can't use that as a guide.
-* Style Parameters
-** BorderStyle
-*** BorderStyle 1 works.
-*** BorderStyle 3 works for all likely use cases, though it does not work when part of the text is made transparent (the border will still be there).
-*** You can use the function `setBorderStyle` on the subtitle object to override the styles in the subtitle document.
-**** @setBorderStyle(0)@ will tell the renderer to use the styles as defined in the subtitle document.
-**** @setBorderStyle(1)@ will make all subtitle lines use border style 1.
-**** @setBorderStyle(3)@ will make all subtitle lines use border style 3.
-* Event Overrides
-** \K and \kf
-*** Using \t() to change the colors during the \kf effect does not work.
 
 *Not Implemented*
 * [Script Info]
