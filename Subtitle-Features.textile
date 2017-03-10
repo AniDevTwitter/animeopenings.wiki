@@ -38,13 +38,12 @@
 ** PlayDepth
 *** Subtitle color depth.
 * Style Parameters
-** Encoding
+** Encoding (and \fe)
+*** Changes font encoding (Windows-1252, UTF-8, ...).
 * Event Parameters
 ** Effect
 *** I don't know what this does.
 * Event Overrides
-** \fe
-*** Changes font encoding (Windows-1252, UTF-8, ...).
 ** \xbord, \ybord
 *** Not sure how to do these.
 * [Events] Picture, Sound, Movie, and Command
