@@ -5,10 +5,10 @@
 *** All subtitles will be displayed this many seconds earlier than stated by their line.
 * Style Parameters
 ** Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, and MarginV
-** You can use the function `setBorderStyle` on the subtitle object to override the styles in the subtitle document.
-*** @setBorderStyle(0)@ will tell the renderer to use the styles as defined in the subtitle document.
-*** @setBorderStyle(1)@ will make all subtitle lines use border style 1.
-*** @setBorderStyle(3)@ will make all subtitle lines use border style 3.
+** You can use the function `setBorderStyle` on the subtitle manager object to override the styles in the subtitle document.
+*** @setBorderStyle(video,0)@ will tell the renderer to use the styles as defined in the subtitle document.
+*** @setBorderStyle(video,1)@ will make all subtitle lines use border style 1.
+*** @setBorderStyle(video,3)@ will make all subtitle lines use border style 3.
 ** Custom Parameter 'Blur'
 *** Has same effect as the event overrides \be and \blur.
 ** Parameter order does not matter. Unset parameters can be omitted.
