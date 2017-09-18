@@ -34,10 +34,14 @@
 
 *Not Implemented*
 * [Script Info]
+** ScaledBorderAndShadow
+*** This is currently always on, because that's how SVG's work.
 ** Collisions
 ** PlayDepth
 *** Subtitle color depth.
 * Style Parameters
+** Justify
+*** "Added by libjass in late 2016.":https://github.com/libass/libass/pull/241
 ** Encoding (and \fe)
 *** Changes font encoding (Windows-1252, UTF-8, ...).
 * Event Parameters
