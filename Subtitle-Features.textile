@@ -5,20 +5,22 @@
 *** All subtitles will be displayed this many seconds earlier than stated by their line.
 * Style Parameters
 ** Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, and MarginV
-** You can use the function `setBorderStyle` on the subtitle manager object to override the styles in the subtitle document.
+** You can use the function @setBorderStyle@ on the subtitle manager object to override the styles in the subtitle document.
 *** @setBorderStyle(video,0)@ will tell the renderer to use the styles as defined in the subtitle document.
 *** @setBorderStyle(video,1)@ will make all subtitle lines use border style 1.
 *** @setBorderStyle(video,3)@ will make all subtitle lines use border style 3.
 ** Custom Parameter 'Blur'
 *** Has same effect as the event overrides \be and \blur.
+** Custom Parameter 'Justify'
+*** "Added by libjass in late 2016.":https://github.com/libass/libass/pull/241
 ** Parameter order does not matter. Unset parameters can be omitted.
 * Event Parameters
 ** Layer, Start, End, Style, MarginL, MarginR, MarginV, and Text
 * Event Overrides
 ** \n and \N
 *** Soft and hard line breaks.
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \p, \pbo, \pos(), \q, \r, \shad, \xshad, and \yshad
-** \t()
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \p, \pbo, \pos(), \q, \r, \shad, \xshad, \yshad, and \t()
+*** \be is treated as a shorthand for \blur.
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
 
 *Partially Implemented*
@@ -29,21 +31,19 @@
 *** 1: end-of-line word wrapping (not supported)
 *** 2: no word wrapping, \n also breaks (default)
 *** 3: same as 0, but lower line gets wider (not supported)
+** ScaledBorderAndShadow
+*** This is currently always on, because that's how SVG's work. The value is parsed, but not used because it's almost always on anyway, and it's usually a mistake when it's off.
 ** Timer
 *** The value is read in, but I've found two conflicting descriptions of what it actually does, and VLC seems to ignore it so I can't use that as a guide.
 
 *Not Implemented*
 * [Script Info]
-** ScaledBorderAndShadow
-*** This is currently always on, because that's how SVG's work.
 ** Collisions
 ** PlayDepth
 *** Subtitle color depth.
 * Style Parameters
-** Justify
-*** "Added by libjass in late 2016.":https://github.com/libass/libass/pull/241
 ** Encoding (and \fe)
-*** Changes font encoding (Windows-1252, UTF-8, ...).
+*** Changes font encoding (Windows-1252, UTF-8, ...). While technically possible to implement, this one feature would be more complicated than almost everything else combined. Just use UTF-8.
 * Event Parameters
 ** Effect
 *** I don't know what this does.
@@ -55,9 +55,9 @@
 * [Fonts]
 ** No.
 * [Graphics]
-** Could probably be implemented.
+** Could probably be implemented, but I've never seen it used.
 
-*Other Issues (Last Checked April 21, 2017)*
+*Other Issues (Last Checked September 20, 2017)*
 * \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported":https://bugs.chromium.org/p/chromium/issues/detail?id=109224.
 * Spacing and \fsp do not work in Firefox because "letter-spacing is not yet supported":https://bugzilla.mozilla.org/show_bug.cgi?id=371787.
 * Various things may not be positioned correctly in Chrome because they don't yet support using the "CSS transform-origin property on SVG elements":https://jsfiddle.net/ccyjdcky/ ("this is a SVG2 issue, not a CSS issue":http://stackoverflow.com/a/35640653/3878168).
