@@ -40,7 +40,6 @@
 *** Paths defined on the same line are not XOR'd with each other.
 *** The "c" command is supposed to nicely close a curve, but it just draws a straight line.
 *** The "s" command is not properly translated unless it only has 3 coordinates.
-*** The "p" command does nothing.
 
 *Not Implemented*
 * [Script Info]
