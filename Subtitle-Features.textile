@@ -19,7 +19,7 @@
 * Event Overrides
 ** \n and \N
 *** Soft and hard line breaks.
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \p, \pbo, \pos(), \q, \r, \shad, \xshad, \yshad, and \t()
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \pbo, \pos(), \q, \r, \shad, \xshad, \yshad, and \t()
 *** \be is treated as a shorthand for \blur.
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
 
@@ -35,6 +35,12 @@
 *** This is currently always on, because that's how SVG's work. The value is parsed, but not used because it's almost always on anyway, and it's usually a mistake when it's off.
 ** Timer
 *** The value is read in, but I've found two conflicting descriptions of what it actually does, and VLC seems to ignore it so I can't use that as a guide.
+* Event Overrides
+** \p
+*** Paths defined on the same line are not XOR'd with each other.
+*** The "c" command is supposed to nicely close a curve, but it just draws a straight line.
+*** The "s" command is not properly translated unless it only has 3 coordinates.
+*** The "p" command does nothing.
 
 *Not Implemented*
 * [Script Info]
@@ -57,7 +63,7 @@
 * [Graphics]
 ** Could probably be implemented, but I've never seen it used.
 
-*Other Issues (Last Checked November 26, 2017)*
+*Other Issues (Last Checked April 12, 2018)*
 * \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported on SVG elements":https://bugs.chromium.org/p/chromium/issues/detail?id=109224.
 * Spacing and \fsp do not work in Firefox because "letter-spacing is not yet supported":https://bugzilla.mozilla.org/show_bug.cgi?id=371787.
 * Various things may not be positioned correctly in "Chrome before version 64, or in Opera before version 51":https://www.chromestatus.com/feature/6643927633362944.
