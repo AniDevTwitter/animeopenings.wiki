@@ -44,6 +44,7 @@
 *Not Implemented*
 * [Script Info]
 ** Collisions
+*** Could be implemented, but would require many expensive computations. Since this "feature" is mostly used when more than one person is speaking at a time, which doesn't really happen with our use-case, this will not be implemented unless it can be made significantly more performant.
 ** PlayDepth
 *** Subtitle color depth.
 * Style Parameters
