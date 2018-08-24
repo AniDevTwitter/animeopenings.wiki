@@ -1,6 +1,6 @@
 *Fully Implemented*
 * [Script Info]
-** PlayResX and PlayResY
+** PlayResX, and PlayResY
 ** Custom Setting 'TimeOffset'
 *** All subtitles will be displayed this many seconds earlier than stated by their line.
 * Style Parameters
@@ -25,6 +25,8 @@
 
 *Partially Implemented*
 * [Script Info]
+** Collisions
+*** Paths are not yet moved with the line they're a part of.
 ** WrapStyle (and \q)
 *** Changes line wrapping style. \N always breaks.
 *** 0: smart wrapping, lines are evenly broken (not supported)
@@ -43,8 +45,6 @@
 
 *Not Implemented*
 * [Script Info]
-** Collisions
-*** Could be implemented, but would require many expensive computations. Since this "feature" is mostly used when more than one person is speaking at a time, which doesn't really happen with our use-case, this will not be implemented unless it can be made significantly more performant.
 ** PlayDepth
 *** Subtitle color depth.
 * Style Parameters
@@ -52,7 +52,12 @@
 *** Changes font encoding (Windows-1252, UTF-8, ...). While technically possible to implement, this one feature would be more complicated than almost everything else combined. Just use UTF-8.
 * Event Parameters
 ** Effect
-*** I don't know what this does.
+*** Karaoke
+**** This effect was obsoleted by the karaoke event overrides.
+*** Scroll Up/Down
+**** This is essentially just a restricted \move() override with a possible fade at the top and bottom.
+*** Banner
+**** Same as Scroll Up/Down, but horizontal. Also forces text into a single line regardless of length.
 * Event Overrides
 ** \xbord, \ybord
 *** Not sure how to do these.
@@ -63,7 +68,9 @@
 * [Graphics]
 ** Could probably be implemented, but I've never seen it used.
 
-*Other Issues (Last Checked August 1, 2018)*
+*Other Issues (Last Checked August 23, 2018)*
 * \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported on SVG elements":https://bugs.chromium.org/p/chromium/issues/detail?id=109224.
 * Spacing and \fsp do not work in Firefox because "letter-spacing is not yet supported":https://bugzilla.mozilla.org/show_bug.cgi?id=371787.
 * Various things may not be positioned correctly in "Chrome before version 64, or in Opera before version 51":https://www.chromestatus.com/feature/6643927633362944.
+* Bitmap Scaling
+** The subtitles are supposed to be rendered at one resolution and then scaled to cover the video, but they don't. Because we are using SVG's - whose main purpose is to cleanly display content at any scale - the subtitles are instead rendered at their final size. This isn't always a problem, but especially on older videos that are lower quality, the subtitles will be noticeably sharper than the video.
