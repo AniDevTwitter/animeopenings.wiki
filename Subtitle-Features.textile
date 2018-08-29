@@ -22,6 +22,8 @@
 ** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \pbo, \pos(), \q, \r, \shad, \xshad, \yshad, and \t()
 *** \be is treated as a shorthand for \blur.
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
+* [Fonts]
+** Since we aren't actually parsing the decoded fonts, I'm just making some guesses at what the name of the font actually is. I think it should actually work most of the time though. We can decode any font format, but that doesn't mean every (or any) browser knows what to do with it. TTF and OTF fonts should work the best.
 
 *Partially Implemented*
 * [Script Info]
@@ -62,8 +64,6 @@
 ** \xbord, \ybord
 *** Not sure how to do these.
 * [Events] Picture, Sound, Movie, and Command
-** No.
-* [Fonts]
 ** No.
 * [Graphics]
 ** Could probably be implemented, but I've never seen it used.
