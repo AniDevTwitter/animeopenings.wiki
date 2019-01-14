@@ -1,6 +1,6 @@
 *Fully Implemented*
 * [Script Info]
-** PlayResX, and PlayResY
+** Collisions, PlayResX, and PlayResY
 ** Custom Setting 'TimeOffset'
 *** All subtitles will be displayed this many seconds earlier than stated by their line.
 * Style Parameters
@@ -27,8 +27,6 @@
 
 *Partially Implemented*
 * [Script Info]
-** Collisions
-*** Paths are not yet moved with the line they're a part of.
 ** WrapStyle (and \q)
 *** Changes line wrapping style. \N always breaks.
 *** 0: smart wrapping, lines are evenly broken (not supported)
@@ -42,8 +40,6 @@
 * Event Overrides
 ** \p
 *** Paths defined on the same line are not XOR'd with each other.
-*** The "c" command is supposed to nicely close a curve, but it just draws a straight line.
-*** The "s" command is not properly translated unless it only has 3 coordinates.
 
 *Not Implemented*
 * [Script Info]
@@ -68,9 +64,9 @@
 * [Graphics]
 ** Could probably be implemented, but I've never seen it used.
 
-*Other Issues (Last Checked August 23, 2018)*
+*Other Issues (Last Checked January 13, 2019)*
 * \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported on SVG elements":https://bugs.chromium.org/p/chromium/issues/detail?id=109224.
 * Spacing and \fsp do not work in Firefox because "letter-spacing is not yet supported":https://bugzilla.mozilla.org/show_bug.cgi?id=371787.
 * Various things may not be positioned correctly in "Chrome before version 64, or in Opera before version 51":https://www.chromestatus.com/feature/6643927633362944.
-* Some features (notably collisions) will cause the subtitle rendering to break in Edge because Edge doesn't properly support DOMRects. I haven't been able to find anything that says they're working on fixing this.
+* Some features (notably collisions) will cause the subtitle rendering to break in Edge because Edge doesn't properly support DOMRects. Edge is moving to Blink soon anyways, so this will work but it will have the same issues as Chrome.
 * The subtitles are supposed to be rendered at one resolution and then scaled to cover the video, but they don't. Because we are using SVG's - whose main purpose is to cleanly display content at any scale - the subtitles are instead rendered at their final size. This isn't always a problem, but especially on older videos that are lower quality, the subtitles will be noticeably sharper than the video.
