@@ -9,6 +9,7 @@
 *** @setBorderStyle(video,0)@ will tell the renderer to use the styles as defined in the subtitle document.
 *** @setBorderStyle(video,1)@ will make all subtitle lines use border style 1.
 *** @setBorderStyle(video,3)@ will make all subtitle lines use border style 3.
+*** @setBorderStyle(video,4)@ will make all subtitle lines use border style 4.
 ** Custom Parameter 'Blur'
 *** Has same effect as the event overrides \be and \blur.
 ** Custom Parameter 'Justify'
