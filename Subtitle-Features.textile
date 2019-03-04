@@ -39,7 +39,7 @@
 ** ScaledBorderAndShadow
 *** This is currently always on, because that's how SVG's work. The value is parsed, but not used because it's almost always on anyway, and it's usually a mistake when it's off.
 ** Timer
-*** The value is read in, but I've found two conflicting descriptions of what it actually does, and VLC seems to ignore it so I can't use that as a guide.
+*** The value is read in, but I've found two conflicting descriptions of what it actually does, and both MPC-HC and VLC seem to ignore it so I can't use them as a guide.
 * Event Overrides
 ** \p
 *** Paths defined on the same line are not XOR'd with each other.
