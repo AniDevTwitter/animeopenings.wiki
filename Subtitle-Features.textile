@@ -41,6 +41,8 @@
 ** Timer
 *** The value is read in, but I've found two conflicting descriptions of what it actually does, and both MPC-HC and VLC seem to ignore it so I can't use them as a guide.
 * Event Overrides
+** \xbord and \ybord
+*** Only one border value can be used, but these values can override that if they are smaller than the current value.
 ** \p
 *** Paths defined on the same line are not XOR'd with each other.
 ** \pbo
@@ -61,9 +63,6 @@
 **** This is essentially just a restricted \move() override with a possible fade at the top and bottom.
 *** Banner
 **** Same as Scroll Up/Down, but horizontal. Also forces text into a single line regardless of length.
-* Event Overrides
-** \xbord, \ybord
-*** Not sure how to do these.
 * [Events] Picture, Sound, Movie, and Command
 ** No.
 * [Graphics]
