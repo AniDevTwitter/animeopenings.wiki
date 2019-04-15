@@ -32,10 +32,11 @@
 * [Script Info]
 ** WrapStyle (and \q)
 *** Changes line wrapping style. \N always breaks.
-*** 0: smart wrapping, lines are evenly broken (not supported)
-*** 1: end-of-line word wrapping (not supported)
-*** 2: no word wrapping, \n also breaks (default)
-*** 3: same as 0, but lower line gets wider (not supported)
+*** 0: Equal length lines with the top line longer than the bottom.
+*** 1: Tries to fit as much text on a line as possible with overflow going to the next line(s).
+*** 2: No automatic wrapping; long lines just go off the edge of the screen. \n also breaks. (default)
+*** 3: Equal length lines with the bottom line longer than the top.
+*** There are still some bugs with this, but it mostly works.
 ** ScaledBorderAndShadow
 *** This is currently always on, because that's how SVG's work. The value is parsed, but not used because it's almost always on anyway, and it's usually a mistake when it's off.
 ** Timer
