@@ -7,7 +7,7 @@
 *** 1: Tries to fit as much text on a line as possible with overflow going to the next line(s).
 *** 2: No automatic wrapping; long lines just go off the edge of the screen. \n also breaks. (default)
 *** 3: Equal length lines with the bottom line longer than the top.
-*** This mostly works, except that it doesn't smoothly re-wrap the lines during some transitions. Due to the way CSS works, I can get the size of the text before a transition, but as soon as it starts I can only get its final size.
+*** This will only re-wrap the lines if they become too wide. If a line gets smaller it will not be re-wrapped.
 ** Custom Setting 'TimeOffset'
 *** All subtitles will be displayed this many seconds earlier than stated by their line.
 * Style Parameters
@@ -27,7 +27,7 @@
 * Event Overrides
 ** \n and \N
 *** Soft and hard line breaks.
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fsc, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \pos(), \q, \r, \shad, \xshad, \yshad, and \t()
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \pos(), \q, \r, \shad, \xshad, \yshad, and \t()
 *** \be is treated as a shorthand for \blur.
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
 ** Custom override \fsc.
