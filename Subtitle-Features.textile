@@ -18,7 +18,8 @@
 *** @setBorderStyle(video,3)@ will make all subtitle lines use border style 3.
 *** @setBorderStyle(video,4)@ will make all subtitle lines use border style 4.
 ** Custom Parameter 'Blur'
-*** Has same effect as the event overrides \be and \blur.
+*** "Added by libass at the start of 2013.":https://github.com/libass/libass/commit/794fa0f2cb8c3b3b5fc9e26dbca489fae1b5d1ab
+*** Has same effect as the \blur event override.
 ** Custom Parameter 'Justify'
 *** "Added by libass in late 2016.":https://github.com/libass/libass/pull/241
 ** Parameter order does not matter. Unset parameters can be omitted.
