@@ -29,10 +29,13 @@
 ** \n and \N
 *** Soft and hard line breaks.
 ** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \pos(), \q, \r, \shad, \xshad, \yshad, and \t()
-*** \be is treated as a shorthand for \blur.
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
 ** Custom override \fsc.
 *** Same as using \fscx and \fscy with the same value.
+** Custom override \te.
+*** This can be used to mark the end of a transition instead of using parentheses.
+*** ex. @\t(<overrides>)@ becomes @\t<overrides>\te@.
+*** You can still use parentheses if you want.
 * [Fonts]
 ** Since we aren't actually parsing the decoded fonts, I'm just making some guesses at what the name of the font actually is. I think it should actually work most of the time though. We can decode any font format, but that doesn't mean every (or any) browser knows what to do with it. TTF and OTF fonts should work the best.
 
@@ -70,8 +73,9 @@
 * [Graphics]
 ** Could probably be implemented, but I've never seen it used.
 
-*Other Issues (Last Checked February 12, 2019)*
-* \be, \blur, \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported on SVG elements":https://bugs.chromium.org/p/chromium/issues/detail?id=109224.
+*Other Issues (Last Checked May 28, 2019)*
+* \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported on SVG elements":https://bugs.chromium.org/p/chromium/issues/detail?id=109224.
+* Blurs on an element with a border are disabled because I don't currently have a way of blurring *just* the border, and blurring everything looks bad when that's not what's supposed to happen.
 * Various things may not be positioned correctly in "Chrome before version 64, or in Opera before version 51":https://www.chromestatus.com/feature/6643927633362944.
 * If some text has both italics and a border, and the font does not have an italic version, Firefox will fail to generate one. The border will still be displayed correctly.
 * The subtitles are supposed to be rendered at one resolution and then scaled to cover the video, but they don't. Because we are using SVG's - whose main purpose is to cleanly display content at any scale - the subtitles are instead rendered at their final size. This isn't always a problem, but especially on older videos that are lower quality, the subtitles will be noticeably sharper than the video.
