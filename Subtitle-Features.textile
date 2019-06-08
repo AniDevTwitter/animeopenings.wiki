@@ -28,7 +28,7 @@
 * Event Overrides
 ** \n and \N
 *** Soft and hard line breaks.
-** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \clip, \iclip, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \pos(), \q, \r, \shad, \xshad, \yshad, and \t()
+** \b0, \b1, \b100, \b200, \b300, \b400, \b500, \b600, \b700, \b800, \b900, \i, \u, \s, \alpha, \1a, \2a, \3a, \4a, \a, \an, \be, \blur, \bord, \c, \1c, \2c, \3c, \4c, \fad(), \fade(), \fax, \fay, \fn, \fr, \frx, \fry, \frz, \fs, \fscx, \fscy, \fsp, \k, \K, \kf, \ko, \kt, \move(), \org(), \pos(), \q, \r, \shad, \xshad, \yshad, and \t()
 *** \t() has been modified to work on \pos(). It functions the same as \move(), except it also lets you use \t()'s accel parameter.
 ** Custom override \fsc.
 *** Same as using \fscx and \fscy with the same value.
@@ -48,6 +48,8 @@
 * Event Overrides
 ** \xbord and \ybord
 *** Only one border value can be used, but these values can override that if they are smaller than the current value.
+** \clip and \iclip
+*** Transitions on these are not supported.
 ** \p
 *** Paths defined on the same line are not XOR'd with each other.
 ** \pbo
