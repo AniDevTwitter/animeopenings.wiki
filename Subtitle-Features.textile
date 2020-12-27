@@ -75,9 +75,9 @@
 * [Graphics]
 ** Could probably be implemented, but I've never seen it used.
 
-*Other Issues (Last Checked May 28, 2019)*
-* \shad, \xshad, and \yshad do not work in Chrome because the "drop-shadow filter is not yet supported on SVG elements":https://bugs.chromium.org/p/chromium/issues/detail?id=109224.
+*Other Issues (Last Checked December 27, 2020)*
+* \shad, \xshad, and \yshad do not work in Chrome before version 89 because the "drop-shadow filter is not supported on SVG elements":https://chromestatus.com/feature/5076637643177984.
 * Blurs on an element with a border are disabled because I don't currently have a way of blurring *just* the border, and blurring everything looks bad when that's not what's supposed to happen.
-* Various things may not be positioned correctly in "Chrome before version 64, or in Opera before version 51":https://www.chromestatus.com/feature/6643927633362944.
+* Various things may not be positioned correctly in "Chrome before version 64, or in Opera before version 51":https://chromestatus.com/feature/6643927633362944.
 * If some text has both italics and a border, and the font does not have an italic version, Firefox will fail to generate one. The border will still be displayed correctly.
 * The subtitles are supposed to be rendered at one resolution and then scaled to cover the video, but they don't. Because we are using SVG's - whose main purpose is to cleanly display content at any scale - the subtitles are instead rendered at their final size. This isn't always a problem, but especially on older videos that are lower quality, the subtitles will be noticeably sharper than the video.
